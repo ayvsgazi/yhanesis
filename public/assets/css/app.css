@@ -1,0 +1,111 @@
+/* App theme (mobile-first) */
+:root {
+  --bg0: #0b1220;
+  --bg1: #0f1b33;
+  --panel: rgba(255, 255, 255, 0.08);
+  --panel2: rgba(255, 255, 255, 0.12);
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.68);
+  --brand: #22c55e;
+  --brand2: #f59e0b;
+  --danger: #ef4444;
+  --shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+  --radius: 16px;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Source Sans 3", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--text);
+  background: radial-gradient(1200px 700px at 20% 10%, rgba(34, 197, 94, 0.18), transparent 60%),
+              radial-gradient(900px 520px at 85% 20%, rgba(245, 158, 11, 0.18), transparent 55%),
+              linear-gradient(180deg, var(--bg0), var(--bg1));
+}
+
+.app-nav {
+  background: rgba(10, 16, 30, 0.65) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.navbar-brand {
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  letter-spacing: 0.3px;
+}
+
+.app-shell {
+  min-height: 100%;
+}
+
+.app-card {
+  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.app-card .card-header {
+  background: rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.btn-brand {
+  background: linear-gradient(90deg, #16a34a, #22c55e);
+  border: none;
+}
+
+.btn-brand:hover {
+  filter: brightness(1.05);
+}
+
+.text-muted-soft {
+  color: var(--muted) !important;
+}
+
+.fade-up {
+  animation: fadeUp 420ms ease-out both;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.table {
+  color: var(--text);
+}
+
+.table thead {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+  color: var(--text);
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.form-control, .form-select {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--text);
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: rgba(34, 197, 94, 0.55);
+  box-shadow: 0 0 0 0.25rem rgba(34, 197, 94, 0.15);
+}
+
+.alert {
+  border-radius: 12px;
+}
+
+/* QR scanner layout */
+.qr-stage {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: var(--radius);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  overflow: hidden;
+}

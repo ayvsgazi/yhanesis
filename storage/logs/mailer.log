@@ -1,0 +1,8 @@
+{"time":"2026-04-27 23:20:16","level":"ERROR","message":"PHPMailer dosyalari yuklenemedi","context":{"to":"admin@ayavas.gen.tr","subject":"G\u00fcvenli Giri\u015f Kodu"}}
+{"time":"2026-04-27 23:20:16","level":"ERROR","message":"PHP mail() fonksiyonu kullanilamiyor","context":{"to":"admin@ayavas.gen.tr","subject":"G\u00fcvenli Giri\u015f Kodu"}}
+{"time":"2026-04-27 23:46:10","level":"ERROR","message":"PHPMailer dosyalari yuklenemedi","context":{"to":"admin@ayavas.gen.tr","subject":"G\u00fcvenli Giri\u015f Kodu"}}
+{"time":"2026-04-27 23:46:10","level":"ERROR","message":"PHP mail() fonksiyonu kullanilamiyor","context":{"to":"admin@ayavas.gen.tr","subject":"G\u00fcvenli Giri\u015f Kodu"}}
+{"time":"2026-04-27 23:56:11","level":"INFO","message":"Mail gonderildi","context":{"to":"admin@ayavas.gen.tr","subject":"G\u00fcvenli Giri\u015f Kodu","transport":"smtp"}}
+{"time":"2026-05-04 10:01:13","level":"INFO","message":"Mail gonderildi","context":{"to":"admin@ayavas.gen.tr","subject":"G\u00fcvenli Giri\u015f Kodu","transport":"smtp"}}
+{"time":"2026-05-04 10:04:31","level":"INFO","message":"Mail gonderildi","context":{"to":"musa.gunal@gazi.k12.tr","subject":"G\u00fcvenli Giri\u015f Kodu","transport":"smtp"}}
+{"time":"2026-05-04 10:08:38","level":"INFO","message":"Mail gonderildi","context":{"to":"sef@ayavas.gen.tr","subject":"G\u00fcvenli Giri\u015f Kodu","transport":"smtp"}}

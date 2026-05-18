@@ -1,0 +1,16 @@
+Options -Indexes
+
+DirectoryIndex index.php
+
+RewriteEngine On
+
+# Block direct web access to application code / secrets
+RewriteRule ^(app|config|sql|public)(/|$) - [F,L]
+
+# Serve existing files/directories as-is
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Otherwise, send everything to the front controller
+RewriteRule ^ index.php [L]
